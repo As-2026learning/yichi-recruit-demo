@@ -1,0 +1,1 @@
+const n={position:"💼",profile:"📝",experience:"🔧",submit:"📨",interview:"📅",query:"🔍",process:"📋",success:"🎉"},c=4;function i(e,t){const s=r=>String(r).padStart(2,"0");return t?`STEP ${s(e)} / ${s(t)}`:`STEP ${s(e)}`}export{n as H,c as a,i as s};
